@@ -30,5 +30,4 @@ The dataset contains both numeric and categorical features relevant to the topic
 - ✅ Some features are highly correlated and may be redundant.  
 - ✅ Recommended modeling approach: focus on impactful features, handle skewed data, and reduce redundancy.
 
-## 🔹 Author
-**Raghad Fahad**
+
